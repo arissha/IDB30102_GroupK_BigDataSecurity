@@ -1,7 +1,7 @@
 # IDB30102_GroupK_BigDataSecurity
 
 ## Research Title
-**A Hybrid Layered Security Framework for Privacy-Preserving and Scalable Big Data Storage and Processing** *(Working Title – finalize with team)*
+**A Hybrid Layered Security Framework for Privacy-Preserving and Scalable Big Data Storage and Processing** *(Working Title – to be finalized by the group)*
 
 ## Group Information
 - **Course:** IDB30102 – Research Methodology (October 2026)
@@ -9,59 +9,59 @@
 - **Programme:** Bachelor of Cybersecurity Technology (BCSS)
 - **Lecturer:** Dr. Delina Beh Mei Yin
 - **Group:** K
-- **Assigned Research Area:** Big Data Security (Secure storage and processing; privacy; distributed systems)
+- **Research Area:** Big Data Security (Secure storage & processing, privacy, distributed systems)
 - **Group Members:**
   1. **Member 1 (Leader):** Tengku Nor Arissha Binti Tengku Nashruddin (52215125159)
   2. **Member 2:** Muhammad Farhan Bin Ismail (52215225203)
   3. **Member 3:** Aliya Natasha (52215125049)
   4. **Member 4:** Muhammad Syafiq Bin Ridzuan (52215125897)
 
-## Research Problem
-1. **Security vs. Performance Overhead in Distributed Storage:** Distributed big data platforms such as Hadoop Distributed File System (HDFS) often lack strong default protections (e.g., encryption and TLS disabled by default), while applying conventional or poorly optimized encryption schemes introduces significant latency, CPU overhead, and key-management weaknesses on large-scale datasets.
-2. **Privacy–Utility Trade-offs and Limited Large-Scale Validation:** Existing privacy-preserving and decentralized mechanisms (such as differential privacy, federated learning, k-anonymity, and blockchain/IPFS) frequently trade off analytical accuracy for privacy, lack fine-grained attribute revocation, or are evaluated only on small, simulated datasets without attack-scenario testing.
+## What We Are Solving (Research Problem)
+1. **Heavy overhead vs. weak defaults:** Distributed platforms like HDFS often leave encryption, TLS, and strong access controls turned off by default. On the other hand, adding standard or layered encryption tends to slow things down, spike CPU usage, or rely on outdated methods like DES for key protection.
+2. **Privacy vs. accuracy and small-scale testing:** Many privacy-preserving and decentralized approaches (differential privacy, federated learning, k-anonymity, blockchain/IPFS) reduce analytical accuracy, lack proper attribute revocation, or are only tested on small, simulated setups instead of realistic big data scales.
 
 ## Research Aim
-To propose and outline a scalable, privacy-preserving Big Data Security framework that protects distributed data at rest, in transit, and during processing while maintaining acceptable performance overhead and analytical utility.
+To propose a scalable, privacy-preserving Big Data Security framework that keeps distributed storage and processing safe without adding too much overhead or hurting data usefulness.
 
 ## Research Objectives
-- **RO1:** To investigate and compare existing Big Data Security mechanisms, privacy-preserving techniques, and their limitations across distributed storage and processing environments (2022–2026).
-- **RO2:** To design a layered Big Data Security architecture incorporating lightweight encryption, fine-grained access control, and privacy-preserving mechanisms supported by preliminary technical components.
-- **RO3:** To formulate and evaluate a structured testing plan using representative datasets, baselines, and performance/security metrics.
+- **RO1:** Review and compare existing Big Data Security techniques, privacy-preserving methods, and their gaps across distributed environments (2022–2026).
+- **RO2:** Design a layered Big Data Security architecture that combines lightweight/hybrid encryption, fine-grained access control, and privacy-preserving controls with early technical components.
+- **RO3:** Build a clear evaluation plan using suitable datasets, baselines, and measurable security/performance metrics.
 
-## Proposed Solution & Architecture
-The proposed solution adopts a layered defense approach for distributed big data environments (e.g., Hadoop/HDFS and Apache Spark). It combines:
-- Lightweight/hybrid encryption for data at rest and secure transmission channels;
-- Fine-grained Attribute-Based Access Control (ABAC) for multi-sensitivity datasets;
-- Privacy-preserving analytics and integrity verification to minimize leakage and tampering risks.
+## Proposed Solution
+We plan to use a layered security approach for distributed platforms (such as Hadoop/HDFS and Apache Spark) that brings together:
+- Lightweight/hybrid encryption for data at rest and secure transfers
+- Fine-grained Attribute-Based Access Control (ABAC) for data with different sensitivity levels
+- Privacy-preserving analytics and integrity checks to reduce data leakage and tampering
 
-*(Detailed architecture diagram and process flowchart will be uploaded to `03_Architecture_and_Flowchart/` by Member 3.)*
+*(Our system architecture diagram and flowchart will be placed in `03_Architecture_and_Flowchart/`.)*
 
-## Research Methodology & Development Model
-- **Research Methodology:** Design Science Research (DSR) / Experimental *(Confirm final choice with Member 3)*
-- **Development Model:** Iterative and Incremental *(Write "Not applicable" if no prototype/system is built)*
+## Methodology & Development Model
+- **Research Methodology:** Design Science Research (DSR) / Experimental *(to be confirmed by Member 3)*
+- **Development Model:** Iterative and Incremental *(or "Not applicable" if no prototype is built)*
 
 ## Proposed Evaluation Plan
-- **Baseline:** Unencrypted or standard baseline distributed storage/processing setup (e.g., default HDFS/encryption baseline).
-- **Dataset / Test Environment:** Publicly available or synthetic big data benchmark datasets (e.g., Synthea/SynSocial or log stream samples) on a virtualized/distributed testbed *(No confidential/restricted data uploaded)*.
-- **Metrics:** Encryption/decryption time, throughput, write/query latency, CPU/memory usage, and privacy–utility / accuracy trade-offs.
+- **Baseline:** Standard/default distributed setup (e.g., default HDFS or baseline encryption).
+- **Dataset / Testbed:** Publicly available or synthetic datasets (such as Synthea/SynSocial or sample log streams) on a local/virtualized test environment. *(No restricted or confidential data will be uploaded here.)*
+- **Metrics:** Encryption/decryption time, throughput, write/query latency, CPU usage, and privacy–utility accuracy trade-offs.
 
 ## Repository Structure
-- `README.md` – Project overview, objectives, and repository guide
+- `README.md` – Project overview, objectives, and team guide
 - `01_Research_Papers/` – Paper metadata, DOIs, and official links (no copyrighted PDFs)
-- `02_Literature_Review/` – Literature review analysis tables, comparisons, and gap analysis
+- `02_Literature_Review/` – Literature comparison tables, summaries, and gap analysis
 - `03_Architecture_and_Flowchart/` – System architecture diagram and process flowchart
-- `04_Source_Code/` – Preliminary scripts, configs, and proof-of-concept components
-- `05_Data_or_Sample_Input/` – Non-restricted sample data, descriptions, and official dataset URLs
-- `06_Results_or_Expected_Output/` – Expected outputs, benchmark tables, and evaluation metrics
-- `07_References/` – Full APA 7th references and external resource acknowledgements
+- `04_Source_Code/` – Preliminary scripts, configs, and proof-of-concept files
+- `05_Data_or_Sample_Input/` – Non-restricted sample data and official dataset URLs
+- `06_Results_or_Expected_Output/` – Expected outputs, benchmark tables, and metrics
+- `07_References/` – Complete APA 7th references and external resource links
 
 ## Objective-to-Repository Mapping
-| Objective | Supporting Component | GitHub Location |
+| Objective | Supporting Component | Folder |
 | :--- | :--- | :--- |
-| **RO1** | Study existing methods, comparisons, and research gaps | `01_Research_Papers/`, `02_Literature_Review/` |
-| **RO2** | Architecture, flowchart, and preliminary technical components | `03_Architecture_and_Flowchart/`, `04_Source_Code/` |
-| **RO3** | Sample inputs, dataset links, evaluation plan, and expected outputs | `05_Data_or_Sample_Input/`, `06_Results_or_Expected_Output/` |
+| **RO1** | Existing techniques, comparisons, and gap review | `01_Research_Papers/`, `02_Literature_Review/` |
+| **RO2** | Architecture, flowchart, and early technical components | `03_Architecture_and_Flowchart/`, `04_Source_Code/` |
+| **RO3** | Sample inputs, evaluation plan, and expected outputs | `05_Data_or_Sample_Input/`, `06_Results_or_Expected_Output/` |
 
-## Expected Tools & Execution Instructions
-- **Expected Languages & Tools:** Python, Java, Hadoop/HDFS, Apache Spark, Apache Ranger/Atlas, Docker/VirtualBox *(update to match final `04_Source_Code/`)*.
-- **Execution Instructions:** *(To be updated once preliminary scripts are added to `04_Source_Code/`.)*
+## Tools & How to Run
+- **Expected Tools:** Python, Java, Hadoop/HDFS, Apache Spark, Apache Ranger/Atlas, Docker/VirtualBox *(update to match final uploads in `04_Source_Code/`)*.
+- **Execution Steps:** *(To be updated once preliminary code is pushed to `04_Source_Code/`.)*
